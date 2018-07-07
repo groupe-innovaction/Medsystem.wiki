@@ -10,21 +10,21 @@ Lien vers sa documentation 8.1: https://news.microsoft.com/download/presskits/wi
 Lien vers sa documentation 10: http://www.torrent9.ec/torrent/62054/windows-10-pro-ultra-lightv1803-rs4-fr-x64-13-juin-2018- 
 Windowshttps://www.eyrolles.com/Chapitres/9782212142891/9782212142891.pdf 
  
-**Notepad++ **
+**Notepad++**
 
 Version: 7.5.4 
 Usage: Éditeur de texte qui prend en charge plusieurs langages de programmation. 
 Lien: https://notepad-plus-plus.org/news/notepad-7.5.4-released.html 
 Lien vers sa documentation: https://notepad-plus-plus.org/resources.html 
  
-**Sublime Text **
+**Sublime Text** 
 
 Version: 3 
 Usage: Éditeur de texte qui prend en charge plusieurs langages programmation.  
 Lien: https://www.sublimetext.com/3 
 Lien vers sa documentation: http://www.sublimetext.com/docs/3/ 
  
-**WampServer **
+**WampServer**
 
 Version: 3.1.0 
 Usage: Serveur local installé directement sur l’ordinateur et accessible depuis la barre des tâches à partir d’une petite icone verte. 
@@ -67,42 +67,42 @@ Usage: est un système d’exploitation GNU/Linux basé sur la distribution Linu
 Lien:  http://releases.ubuntu.com/16.04/ 
 Lien vers sa documentation: https://help.ubuntu.com/lts/serverguide/ 
  
-**Openssh**  
+**Openssh**
 
 Version: 6.0 
 Usage: Permet de gérer le service d’accès à distance de manière sécurisée. 
 Lien: https://openssh.fr.softonic.com/ 
 Lien vers sa documentation: https://www.freebsd.org/doc/fr/books/handbook/openssh.html 
  
-**Putty **  
+**Putty**
 
 Version:  
 Usage: Outil permettant d’ouvrir une session à distance sur un serveur via le ssh. 
 Lien: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html 
 Lien vers sa documentation: https://the.earth.li/~sgtatham/putty/0.70/htmldoc/ 
  
-**Apache2  ** 
+**Apache2  **
 
 Version: 2.4.33 
 Usage: Permet la gestion  et/ou le traitement des requêtes http et/ou https. 
 Lien: https://httpd.apache.org/download.cgi 
 Lien vers sa documentation: https://httpd.apache.org/docs/ 
  
-**Haproxy**   
+**Haproxy**
 
 Version: 1.5.19 
 Usage: Permet de garantir une haute disponibilité des données d’un système d’information en répartissant les charges entre les serveurs constituant un cluster (grappes de serveurs en français). 
 Lien: https://www.haproxy.org/download/1.5/src/ 
 Lien vers sa documentation: https://cbonte.github.io/haproxy-dconv/1.7/configuration.html 
  
-**MySQL **  
+**MySQL  **
 
 Version: 8.0.11 
 Usage: Système de gestion de base de données. 
 Lien: https://dev.mysql.com/downloads/installer/ 
 Lien vers sa documentation: https://dev.mysql.com/doc/ 
  
-**Bind9 **  
+**Bind9   **
 
 Version: 9.13.1 
 Usage: Outil permettant  la résolution de nom de domaine en adresse IP et vice versa dans un système. 
@@ -116,7 +116,7 @@ Usage: Outil permettant la gestion de l’envoi et de la réception de courriel 
 Lien: http://www.tucows.com/preview/44193/Postfix 
 Lien vers sa documentation: http://www.postfix.org/documentation.html 
  
-**Dovecot  ** 
+**Dovecot **
 
 Version: 2.2.36 
 Usage: Outil permettant la gestion des boites mails des clients, gère  aussi l’accès aux boites mails des clients via un client de messagerie. Il Implémente le protocole imap(s) ou pop(s) 
@@ -124,7 +124,7 @@ Lien: https://www.dovecot.org/download.html
  Lien vers sa documentation: 
 https://wiki2.dovecot.org/FrontPage?action=show&redirect=PageD%27Accueil 
  
-**Vsftpd   **
+**Vsftpd**
 
 Version: 3.0.3 
 Usage: Gestion de transfert et de partage de fichiers de manière sécurisée dans un système. 
