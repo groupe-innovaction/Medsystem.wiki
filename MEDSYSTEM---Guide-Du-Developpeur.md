@@ -155,8 +155,8 @@ Pour obtenir une copie du code il suffit
 •	Enfin decompressé le ficher que vous venez de télécharger 
 
 
-  
-**Procedure pour compiler l’exécutable **
+
+## Procedure pour compiler l’exécutable 
 
 Pour exécuter le logiciel vous devez suivre ces étapes 
 Vous devez d’abord importer le fichier bdmedsystem.sql contenant la base de données dans Wampserver pour faire cela vous allez:
@@ -169,7 +169,7 @@ Et ensuite
  
 
 
-**Environnements de déploiement**
+## Environnements de déploiement
  
 Serveur de production 
 Ubuntu  
@@ -179,7 +179,7 @@ Prérequis
 •	2 GB de mémoire vive (RAM) minimum 
 •	25 GB d’espace disque dur libre (HDD) minimum 
  
-**Procédure pour déployer l’application web** 
+## Procédure pour déployer l’application web
 
 Pour déployer l’application (web) il faut installer et/ou configurer ces services qui sont:  
 •	Dns : service de résolution de nom de domaine 
@@ -199,7 +199,7 @@ Puis, il faut transférer l’application sur le système. Pour le faire il faut
 •	Quitter le client ftp (filezilla) 
 
 
-**Architecture de l’application** 
+## Architecture de l’application
 
 L'architecture trois tiers 
 Appelée aussi architecture à trois niveaux ou architecture à trois couches est une architecture clientserveur dans laquelle coexistent et sont maintenus des modules indépendants permettant le rendu d'une interface utilisateur (GUI), les process logiques, fonctionnels et métiers ainsi que l'accès aux données.  
@@ -211,7 +211,7 @@ La couche Métier ou Fonctionnelle: C'est la seconde couche qui compose l'infras
 La couche d'accès aux données: C'est la troisième couche qui compose l'infrastructure trois-tiers: elle correspond au serveur de base de données. Il s'agit de la couche d'accès aux données. 
   
  
-**Diagramme des cas d’utilisation** 
+## Diagramme des cas d’utilisation
 Diagramme pour le cas d’utilisation pour authentification. 
  
 •	Cas d’utilisation 1: gérer authentification 
@@ -223,7 +223,7 @@ Préconditions:  1- L’utilisateur doit être un employé de l’institution.
 
                        
  
-**Description des événements (cas normal). **
+## Description des événements (cas normal). 
 
 Événements acteurs 	Réponse du système 
 1- L’utilisateur démarre le processus d’authentification. 
