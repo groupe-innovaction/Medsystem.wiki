@@ -255,7 +255,7 @@ Message 2- Username ou password incorrect
 
 Diagramme de cas d’utilisation pour l’acteur MEDECIN (gestion de dossier et gestion de prescription)
   
-**Norme de programmation **
+## Norme de programmation 
 
 Aucune technique specifique n’est utilisée par contre la nomenclature des fichiers est facilement identifiable.  
 Par exemple:
